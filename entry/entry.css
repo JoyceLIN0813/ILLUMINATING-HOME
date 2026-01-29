@@ -1,0 +1,103 @@
+/* ===================================================
+   ENTRY PAGE - called "index" - STYLESHEET
+   =================================================== */
+
+/* ====================== 1. 全局初始化 ====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* 强制所有元素使用指定的等宽字体 */
+  font-family: "IBM Plex Mono", monospace !important;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;         
+  background-color: #000;   
+  color: #fff;
+}
+
+/* ====================== 2. UI 覆盖层布局 ====================== */
+#ui-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10;             
+  pointer-events: none;   
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 60px;
+}
+
+/* ====================== 3. 顶部标题区域 ====================== */
+.main-header {
+  text-align: center;
+  pointer-events: none;
+}
+
+.project-title {
+  color: #ffffff;
+  font-weight: 300;
+  font-size: 1.8rem;
+  letter-spacing: 0.6em;    
+  margin: 0;
+  opacity: 0.9;
+  text-transform: uppercase;
+}
+
+.sub-title {
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.4); 
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;  
+  line-height: 1.6;
+}
+
+/* ====================== 4. 场景动态标签 (由 JS 控制位置) ====================== */
+#scene-labels-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.scene-label {
+  position: absolute;      
+  display: flex;
+  flex-direction: column;   
+  align-items: center;      
+  text-align: center;
+  pointer-events: none;     
+  transform: translateX(-50%); 
+}
+
+/* 第一行：名字 (例如 LZL | Deconstruction) */
+.name-line {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+  white-space: nowrap;      
+}
+
+/* 第二行：副标题 (例如 Whispers of Meaning) */
+.sub-line {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+p.ui-text.sub-title{
+  max-width: 120ch;
+  margin: 10px auto 0;
+  text-align: center;
+  line-height: 1.6;
+}

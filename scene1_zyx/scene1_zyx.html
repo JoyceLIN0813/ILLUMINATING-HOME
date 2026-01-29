@@ -1,0 +1,47 @@
+<!-- 温馨提示： 点击就可以开始你的旅程了！请注意！进去页面以后每个页面多点一下，你就能听到mp3音乐哦，不点就没有-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME - Scene 1 / Discovery</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../global_guideline.css">
+    <link rel="stylesheet" type="text/css" href="scene1_zyx.css">
+
+    <!-- libraries -->
+    <script src="../libraries/p5.min.js"></script>
+    <script src="../libraries/p5.sound.min.js"></script>
+
+    <!-- MediaPipe Hands -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  </head>
+  <body>
+    <script src="global_sound.js"></script>
+    <script src="scene1_zyx.js"></script>
+
+    <div id="navMount"></div>
+
+    <script>
+      // 这里设置当前页面的 step：
+      // index=0, scene1=1, scene2=2, scene3=3
+      window.__NAV_STEP__ = 1; 
+    </script>
+    <script src="../global_nav.js" defer></script>
+
+
+
+
+    <!-- transition -->
+    <div id="page-transition" class="pageTransition" aria-hidden="true">
+      <p id="page-transition-text" class="pageTransition__text"></p>
+    </div>
+    <script src="../transition.js"></script>
+
+  </body>
+</html>
